@@ -2,7 +2,7 @@ name: "KleinLab"
 url: "https://github.com/TheKleinLab/labutil-repo.git"
 
 scripts:
-    export_data:
+    save_data:
         script: "export_data.sh"
         language: "bash"
 
