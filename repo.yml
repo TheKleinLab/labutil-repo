@@ -27,8 +27,8 @@ studies:
               script: "save_data"
               xdg_icon: "sheets"
 
-    CAST_Redux:
-        url: "https://github.com/TheKleinLab/CAST.git"
+    CAST_Aging2022:
+        url: "https://github.com/KleinLab-Projects/CAST_Aging2022.git"
         shortcut_dir: "CAST Aging 2022"
         shortcuts:
             - name: "CAST (Order 1)"
@@ -37,6 +37,20 @@ studies:
             - name: "CAST (Order 2)"
               args: "--condition endo"
               xdg_icon: "mate-panel-fish"
+            - name: "Export Data"
+              script: "save_data"
+              xdg_icon: "sheets"
+
+    SimonFlanker2026:
+        url: "https://github.com/KleinLab-Projects/SimonFlanker_Pupil2026.git"
+        shortcut_dir: "SimonFlanker Honours 2026"
+        shortcuts:
+            - name: "Pupil Conflict Study (Simon First)"
+              args: "--condition S1"
+              xdg_icon: "network-transmit-receive-symbolic"
+            - name: "Pupil Conflict Study (Flanker First)"
+              args: "--condition F1"
+              xdg_icon: "network-transmit-receive-symbolic"
             - name: "Export Data"
               script: "save_data"
               xdg_icon: "sheets"
