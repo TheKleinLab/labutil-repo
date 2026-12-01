@@ -45,10 +45,10 @@ studies:
         url: "https://github.com/KleinLab-Projects/SimonFlanker_Pupil2026.git"
         shortcut_dir: "SimonFlanker Honours 2026"
         shortcuts:
-            - name: "Pupil Conflict Study (Simon First)"
+            - name: "Pupil Study (Simon First)"
               args: "--condition S1"
               xdg_icon: "network-transmit-receive-symbolic"
-            - name: "Pupil Conflict Study (Flanker First)"
+            - name: "Pupil Study (Flanker First)"
               args: "--condition F1"
               xdg_icon: "network-transmit-receive-symbolic"
             - name: "Export Data"
